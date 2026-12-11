@@ -29,16 +29,16 @@ Always learning, always improving.
 <div align="center">
 
 <!-- Languages -->
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=python" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=c" width="40" height="40"/>
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=cpp" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=html" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=css" width="40" height="40"/>
 
 <br/>
 
 <!-- Backend -->
-<img src="https://techstack-generator.vercel.app/django-icon.svg" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=django" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=flask" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=selenium" width="40" height="40"/>
@@ -49,7 +49,7 @@ Always learning, always improving.
 <!-- Databases -->
 <img src="https://skillicons.dev/icons?i=mongo" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=redis" width="40" height="40"/>
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=mysql" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=postgresql" width="40" height="40"/>
 
@@ -57,9 +57,9 @@ Always learning, always improving.
 
 <!-- DevOps & Tools -->
 <img src="https://skillicons.dev/icons?i=git" width="40" height="40"/>
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="40" height="40"/>
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="40" height="40"/>
-<img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=github" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=docker" width="40" height="40"/>
+<img src="https://skillicons.dev/icons?i=kubernetes" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=postman" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=vscode" width="40" height="40"/>
 <img src="https://skillicons.dev/icons?i=pycharm" width="40" height="40"/>
