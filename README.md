@@ -31,7 +31,7 @@
 ## <img src="./assets/stickers/technologist.png" width="34" align="absmiddle" alt="Developer" /> About Me
 
 <div align="center">
-  <img width="340" src="./assets/stickers/coding-laptop.png" alt="Silver Coding Laptop" />
+  <img width="380" src="./assets/stickers/coding-laptop-hd.png" alt="Silver Coding Laptop" />
 </div>
 
 <br/>
