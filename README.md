@@ -117,28 +117,35 @@ class SoftwareEngineer:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammad-mahdi-arbabpouri-552b43312/" target="_blank" title="LinkedIn">
-    <img src="./assets/socials/linkedin.svg" alt="LinkedIn" />
+    <img src="./assets/connect/linkedin.svg" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="https://t.me/Arbabpouri" target="_blank" title="Telegram (@Arbabpouri)">
-    <img src="./assets/socials/telegram.svg" alt="Telegram (@Arbabpouri)" />
+    <img src="./assets/connect/telegram.svg" alt="Telegram" />
   </a>
+  &nbsp;
   <a href="https://t.me/ModernYar" target="_blank" title="Telegram Channel (@ModernYar)">
-    <img src="./assets/socials/telegram-channel.svg" alt="Telegram Channel (@ModernYar)" />
+    <img src="./assets/connect/telegram-channel.svg" alt="Telegram Channel" />
   </a>
+  &nbsp;
   <a href="mailto:mohammadmahdiarbabpouri@gmail.com" target="_blank" title="Gmail">
-    <img src="./assets/socials/gmail.svg" alt="Gmail" />
+    <img src="./assets/connect/gmail.svg" alt="Gmail" />
   </a>
+  &nbsp;
   <a href="https://github.com/Arbabpouri" target="_blank" title="GitHub">
-    <img src="./assets/socials/github.svg" alt="GitHub" />
+    <img src="./assets/connect/github.svg" alt="GitHub" />
   </a>
+  &nbsp;
   <a href="https://stackoverflow.com/users/19901285/mohammadmahdi-arbabpouri" target="_blank" title="Stack Overflow">
-    <img src="./assets/socials/stackoverflow.svg" alt="Stack Overflow" />
+    <img src="./assets/connect/stackoverflow.svg" alt="Stack Overflow" />
   </a>
+  &nbsp;
   <a href="https://instagram.com/Mohammad_Arbabpouri" target="_blank" title="Instagram">
-    <img src="./assets/socials/instagram.svg" alt="Instagram" />
+    <img src="./assets/connect/instagram.svg" alt="Instagram" />
   </a>
+  &nbsp;
   <a href="https://discord.com/invite/SardarCyberym#1740" target="_blank" title="Discord">
-    <img src="./assets/socials/discord.svg" alt="Discord" />
+    <img src="./assets/connect/discord.svg" alt="Discord" />
   </a>
 </p>
 

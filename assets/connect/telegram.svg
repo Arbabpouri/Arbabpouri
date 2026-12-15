@@ -1,0 +1,32 @@
+<svg width="52" height="62" viewBox="0 -28 256 312" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <style>
+    .tile {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: waveFloat 3.0s ease-in-out infinite;
+    }
+    @keyframes waveFloat {
+      0%, 100% {
+        transform: translateY(0px) scale(1);
+        filter: drop-shadow(0px 6px 6px rgba(6, 182, 212, 0.12));
+      }
+      50% {
+        transform: translateY(-20px) scale(1.035);
+        filter: drop-shadow(0px 18px 12px rgba(56, 189, 248, 0.38));
+      }
+    }
+  </style>
+  <g class="tile" style="animation-delay: 0.22s;">
+    <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tg_bg" x1="128" y1="36" x2="128" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2AABEE"/>
+      <stop offset="100%" stop-color="#229ED9"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <circle cx="128" cy="128" r="92" fill="url(#tg_bg)"/>
+  <path d="M174.5 85.2L157.8 164.1C156.5 169.7 153.2 171.1 148.5 168.4L123.1 149.7L110.9 161.5C109.5 162.9 108.4 164 105.7 164L107.5 138.2L154.5 95.8C156.5 94 154 93 151.4 94.8L93.3 131.4L68.2 123.6C62.8 121.9 62.7 118.2 69.3 115.6L167.3 77.8C171.9 76.1 175.9 78.9 174.5 85.2Z" fill="#FFFFFF"/>
+</svg>
+  </g>
+</svg>
