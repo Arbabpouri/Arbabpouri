@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="176" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="176" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A66C2"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1.5" y="1.5" width="173" height="51" rx="12"/>
+    </clipPath>
+    <style>
+      .icon-wrap {
+        transform-origin: 28px 27px;
+        animation: float 3.2s ease-in-out infinite;
+        animation-delay: 0s;
+      }
+      .border-glow {
+        animation: pulseBorder 3.2s ease-in-out infinite;
+        animation-delay: 0s;
+      }
+      .shine {
+        animation: sweep 4.5s ease-in-out infinite;
+        animation-delay: 0s;
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0px) scale(1); }
+        50% { transform: translateY(-2.2px) scale(1.06); }
+      }
+      @keyframes pulseBorder {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-180px) skewX(-20deg); }
+        45%, 100% { transform: translateX(260px) skewX(-20deg); }
+      }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="173" height="51" rx="12" fill="url(#bg)"/>
+  <g clip-path="url(#cardClip)">
+    <rect class="shine" x="0" y="0" width="60" height="54" fill="url(#shimmer)"/>
+  </g>
+  <rect class="border-glow" x="1.5" y="1.5" width="173" height="51" rx="12" stroke="url(#accent)" stroke-width="1.6"/>
+
+  <g class="icon-wrap">
+    <rect x="11" y="10" width="34" height="34" rx="9" fill="url(#accent)"/>
+    <g transform="translate(18, 17) scale(0.8333)">
+      <path fill="#ffffff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+    </g>
+  </g>
+
+  <text x="56" y="25" fill="#f8fafc" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">LinkedIn</text>
+  <text x="56" y="40" fill="#94a3b8" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="500">Let's Connect</text>
+</svg>

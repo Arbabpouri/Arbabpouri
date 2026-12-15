@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="176" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="176" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26A5E4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1.5" y="1.5" width="173" height="51" rx="12"/>
+    </clipPath>
+    <style>
+      .icon-wrap {
+        transform-origin: 28px 27px;
+        animation: float 3.2s ease-in-out infinite;
+        animation-delay: 0.4s;
+      }
+      .border-glow {
+        animation: pulseBorder 3.2s ease-in-out infinite;
+        animation-delay: 0.4s;
+      }
+      .shine {
+        animation: sweep 4.5s ease-in-out infinite;
+        animation-delay: 0.4s;
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0px) scale(1); }
+        50% { transform: translateY(-2.2px) scale(1.06); }
+      }
+      @keyframes pulseBorder {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-180px) skewX(-20deg); }
+        45%, 100% { transform: translateX(260px) skewX(-20deg); }
+      }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="173" height="51" rx="12" fill="url(#bg)"/>
+  <g clip-path="url(#cardClip)">
+    <rect class="shine" x="0" y="0" width="60" height="54" fill="url(#shimmer)"/>
+  </g>
+  <rect class="border-glow" x="1.5" y="1.5" width="173" height="51" rx="12" stroke="url(#accent)" stroke-width="1.6"/>
+
+  <g class="icon-wrap">
+    <rect x="11" y="10" width="34" height="34" rx="9" fill="url(#accent)"/>
+    <g transform="translate(18, 17) scale(0.8333)">
+      <path fill="#ffffff" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+    </g>
+  </g>
+
+  <text x="56" y="25" fill="#f8fafc" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">Telegram</text>
+  <text x="56" y="40" fill="#94a3b8" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="500">@Jarrare</text>
+</svg>

@@ -1,11 +1,17 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
+<!-- Animated Wave Header Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=MohammadMahdi%20Arbabpouri&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Back-End%20Developer%20%E2%80%A2%20Python%20Engineer%20%E2%80%A2%20B.Sc.%20Computer%20Engineering&descAlignY=60&descSize=16" alt="MohammadMahdi Arbabpouri Header" />
 
-<!-- Animated Typing Subtitle -->
+<!-- Animated Greeting & Typing Subtitle -->
+<h2>
+  <img src="./assets/stickers/wave.png" width="32" alt="Wave" />
+  Hey there! Welcome to my GitHub
+  <img src="./assets/stickers/sparkles.png" width="28" alt="Sparkles" />
+</h2>
+
 <a href="https://github.com/Arbabpouri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=45&lines=Back-End+Developer+%7C+Python%2C+Django%2C+FastAPI+%26+Flask;B.Sc.+in+Computer+Engineering+%40+Bu-Ali+Sina+University;Building+Scalable+APIs%2C+Automation+Tools+%26+Telegram+Bots;Clean+Code+%E2%80%A2+SOLID+Principles+%E2%80%A2+System+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=740&height=45&lines=Back-End+Developer+%7C+Python%2C+Django%2C+FastAPI+%26+Flask;B.Sc.+in+Computer+Engineering+%40+Bu-Ali+Sina+University;Building+Scalable+APIs%2C+Automation+Tools+%26+Telegram+Bots;Clean+Code+%E2%80%A2+SOLID+Principles+%E2%80%A2+System+Architecture" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,15 +24,25 @@
   <img src="https://img.shields.io/badge/Iran-%F0%9F%87%AE%F0%9F%87%B7-0f172a?style=for-the-badge" alt="Iran" />
 </p>
 
+<br/>
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
+
 </div>
 
----
+## <img src="./assets/stickers/technologist.png" width="34" align="absmiddle" alt="Developer" /> About Me
 
-## 👨‍💻 About Me
+<img align="right" width="210" src="./assets/stickers/rocket.png" alt="Rocket Animation" />
 
-I'm **MohammadMahdi Arbabpouri**, a **Back-End Developer** and **Computer Engineering graduate (B.Sc.) from Bu-Ali Sina University** 🎓, focused on designing and building **scalable, secure, and maintainable backend systems**.
+I'm **MohammadMahdi Arbabpouri**, a passionate **Back-End Developer** from Iran 🇮🇷 and a **Computer Engineering graduate (B.Sc.) from Bu-Ali Sina University** <img src="./assets/stickers/grad.png" width="22" align="absmiddle" alt="Graduation Cap" />.
 
-With hands-on experience across **Python web frameworks**, **RESTful APIs**, **Telegram bot architecture**, **automation**, and **database engineering**, I enjoy turning complex requirements into clean, reliable, production-ready software.
+I specialize in designing and building **scalable, secure, and high-performance backend systems** — from RESTful APIs and web applications to Telegram bot architectures, automation pipelines, and data-driven tools.
+
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Fast" /> **Clean Code & Maintainability** — Writing readable, modular, production-ready Python
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Architecture" /> **SOLID Principles & Design Patterns** — Thoughtful architecture built to scale
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="APIs" /> **RESTful APIs & Backend Systems** — Django, FastAPI, Flask, Telethon & Async workflows
+- <img src="./assets/stickers/lightning.png" width="18" align="absmiddle" alt="Optimization" /> **Performance, Debugging & Documentation** — Reliable systems that teams love to work with
+
+<br/>
 
 ```python
 class Developer:
@@ -47,26 +63,9 @@ class Developer:
         return "Always learning, always building — let's create something impactful!"
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-## 🚀 Featured Projects
-
-A curated selection of my open-source work across backend engineering, web apps, automation, and computer science:
-
-| Project | Stack | Description |
-| :--- | :---: | :--- |
-| [**TOP — Project Economic Feasibility**](https://github.com/Arbabpouri/TOP) | `Python` `Flet` `Pyodide/WASM` | Client-side UNIDO COMFAR III feasibility study & financial modeling web app ([Live Demo](https://arbabpouri.github.io/TOP/)). |
-| [**telegrambot-base**](https://github.com/Arbabpouri/telegrambot-base) | `Python` `Telethon` `SQLAlchemy` | Modular, extensible Telegram bot architecture with admin management and database migrations. |
-| [**algorithms-across-languages**](https://github.com/Arbabpouri/algorithms-across-languages) | `Python` `C` `Go` | Multi-language open-source collection of classic algorithms & data structures for learning and comparison. |
-| [**CinemaTicket**](https://github.com/Arbabpouri/CinemaTicket) | `Python` `FastAPI` | Modern cinema ticketing backend system built with FastAPI. |
-| [**backup-telegrambot**](https://github.com/Arbabpouri/backup-telegrambot) | `Python` `Automation` | Automated server & file backup utility with direct delivery to Telegram. |
-| [**Crypto-Price**](https://github.com/Arbabpouri/Crypto-Price) | `Python` `HTML/CSS` `JS` | Clean web application for tracking real-time cryptocurrency prices. |
-
-> 💡 Explore all **34+ repositories** on my [GitHub Repositories](https://github.com/Arbabpouri?tab=repositories) page.
-
----
-
-## 🛠️ Tech Stack & Tools
+## <img src="./assets/stickers/rocket.png" width="32" align="absmiddle" alt="Tech Stack" /> Tech Stack & Tools
 
 <div align="center">
 
@@ -80,9 +79,9 @@ A curated selection of my open-source work across backend engineering, web apps,
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-## 🐍 Contribution Snake
+## <img src="./assets/stickers/lightning.png" width="30" align="absmiddle" alt="Contribution Snake" /> Contribution Snake
 
 <div align="center">
 
@@ -90,9 +89,9 @@ A curated selection of my open-source work across backend engineering, web apps,
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-## 📊 GitHub Analytics
+## <img src="./assets/stickers/fire.png" width="32" align="absmiddle" alt="GitHub Analytics" /> GitHub Analytics
 
 <div align="center">
 
@@ -107,25 +106,42 @@ A curated selection of my open-source work across backend engineering, web apps,
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Divider" />
 
-## 📫 Let's Connect
+## <img src="./assets/stickers/handshake.png" width="34" align="absmiddle" alt="Let's Connect" /> Let's Connect
 
 <div align="center">
 
-Feel free to reach out for backend collaborations, open-source projects, or tech discussions!
+<p>Feel free to reach out for backend collaborations, open-source projects, or tech discussions!</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammad-mahdi-arbabpouri-552b43312/" target="_blank">
+    <img src="./assets/socials/linkedin.svg" alt="LinkedIn" />
+  </a>
+  <a href="https://t.me/Jarrare" target="_blank">
+    <img src="./assets/socials/telegram.svg" alt="Telegram" />
+  </a>
+  <a href="mailto:mohammadmahdiarbabpouri@gmail.com" target="_blank">
+    <img src="./assets/socials/gmail.svg" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Arbabpouri" target="_blank">
+    <img src="./assets/socials/github.svg" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://stackoverflow.com/users/19901285/mohammadmahdi-arbabpouri" target="_blank">
+    <img src="./assets/socials/stackoverflow.svg" alt="Stack Overflow" />
+  </a>
+  <a href="https://instagram.com/Mohammad_Arbabpouri" target="_blank">
+    <img src="./assets/socials/instagram.svg" alt="Instagram" />
+  </a>
+  <a href="https://discord.com/invite/SardarCyberym#1740" target="_blank">
+    <img src="./assets/socials/discord.svg" alt="Discord" />
+  </a>
+</p>
 
 <br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-mahdi-arbabpouri-552b43312/)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Jarrare)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadmahdiarbabpouri@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arbabpouri)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19901285/mohammadmahdi-arbabpouri)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Mohammad_Arbabpouri)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/SardarCyberym#1740)
-
-<br/><br/>
 
 <!-- Animated Footer Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=18&fontColor=ffffff&fontAlignY=72" alt="Footer" />
