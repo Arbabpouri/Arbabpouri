@@ -75,7 +75,7 @@ class SoftwareEngineer:
 | **Backend & Automation** | <img src="./assets/skills/backend.svg" alt="Backend" /> |
 | **Databases & Caching** | <img src="./assets/skills/databases.svg" alt="Databases" /> |
 | **DevOps & Workflow** | <img src="./assets/skills/devops.svg" alt="DevOps and Tools" /> |
-| **AI & Agentic Tools** | <img src="./assets/ai/claude.svg" alt="Claude" /> <img src="./assets/ai/antigravity.svg" alt="Antigravity" /> <img src="./assets/ai/gemini.svg" alt="Gemini" /> <img src="./assets/ai/codex.svg" alt="Codex" /> |
+| **AI & Agentic Tools** | <img src="./assets/skills/ai.svg" alt="Claude, Antigravity, Gemini, Codex" /> |
 | **Operating Systems** | <img src="./assets/skills/os.svg" alt="Operating Systems" /> |
 
 </div>
