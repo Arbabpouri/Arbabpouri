@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="44" viewBox="0 0 114 44" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="114" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e2433"/>
+      <stop offset="100%" stop-color="#242938"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="114" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10A37F"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <style>
+      .icon-bob {
+        transform-origin: 22px 22px;
+        animation: bob 3s ease-in-out infinite;
+        animation-delay: 1.5s;
+      }
+      .ring-pulse {
+        animation: pulse 3s ease-in-out infinite;
+        animation-delay: 1.5s;
+      }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px) scale(1); }
+        50% { transform: translateY(-1.8px) scale(1.06); }
+      }
+      @keyframes pulse {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1.2" y="1.2" width="111.6" height="41.6" rx="11" fill="url(#bg)"/>
+  <rect class="ring-pulse" x="1.2" y="1.2" width="111.6" height="41.6" rx="11" stroke="url(#accent)" stroke-width="1.4"/>
+
+  <g class="icon-bob">
+    <rect x="8" y="8" width="28" height="28" rx="8" fill="url(#accent)"/>
+    <g transform="translate(11, 11) scale(0.916)">
+      <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="5.5 7.5 10.5 12 5.5 16.5"/>
+          <line x1="12.5" y1="16.5" x2="18.5" y2="16.5"/>
+        </g>
+    </g>
+  </g>
+
+  <text x="45" y="26.5" fill="#f8fafc" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">Codex</text>
+</svg>

@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=MohammadMahdi%20Arbabpouri&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Back-End%20Developer%20%E2%80%A2%20Python%20Engineer%20%E2%80%A2%20B.Sc.%20Computer%20Engineering&descAlignY=60&descSize=16" alt="MohammadMahdi Arbabpouri Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=MohammadMahdi%20Arbabpouri&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Back-End%20Developer%20%E2%80%A2%20B.Sc.%20Computer%20Engineering&descAlignY=60&descSize=16" alt="MohammadMahdi Arbabpouri Header" />
 
 <!-- Animated Greeting & Typing Subtitle -->
 <h2>
@@ -11,7 +11,7 @@
 </h2>
 
 <a href="https://github.com/Arbabpouri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=740&height=45&lines=Back-End+Developer+%7C+Python%2C+Django%2C+FastAPI+%26+Flask;B.Sc.+in+Computer+Engineering+%40+Bu-Ali+Sina+University;Building+Scalable+APIs%2C+Automation+Tools+%26+Telegram+Bots;Clean+Code+%E2%80%A2+SOLID+Principles+%E2%80%A2+System+Architecture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=760&height=45&lines=Software+Engineer+%26+Back-End+Developer+%7C+Python%2C+Django%2C+FastAPI;B.Sc.+in+Computer+Engineering+%40+Bu-Ali+Sina+University;Building+Scalable+Systems%2C+APIs%2C+Automation+%26+AI-Assisted+Workflows;Clean+Code+%E2%80%A2+SOLID+Principles+%E2%80%A2+System+Architecture" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -32,7 +32,7 @@
 
 <img align="right" width="210" src="./assets/stickers/rocket.png" alt="Rocket Animation" />
 
-I'm **MohammadMahdi Arbabpouri**, a passionate **Back-End Developer** from Iran 🇮🇷 and a **Computer Engineering graduate (B.Sc.) from Bu-Ali Sina University** <img src="./assets/stickers/grad.png" width="22" align="absmiddle" alt="Graduation Cap" />.
+I'm **MohammadMahdi Arbabpouri**, a passionate **Software Engineer & Back-End Developer** from Iran 🇮🇷 and a **Computer Engineering graduate (B.Sc.) from Bu-Ali Sina University** <img src="./assets/stickers/grad.png" width="22" align="absmiddle" alt="Graduation Cap" />.
 
 I specialize in designing and building **scalable, secure, and high-performance backend systems** — from RESTful APIs and web applications to Telegram bot architectures, automation pipelines, and data-driven tools.
 
@@ -44,18 +44,19 @@ I specialize in designing and building **scalable, secure, and high-performance 
 <br/>
 
 ```python
-class Developer:
+class SoftwareEngineer:
     def __init__(self):
         self.name = "MohammadMahdi Arbabpouri"
-        self.role = "Back-End Developer"
+        self.role = "Software Engineer & Back-End Developer"
         self.education = "B.Sc. in Computer Engineering — Bu-Ali Sina University"
         self.location = "Iran 🇮🇷"
         self.core_stack = ["Python", "Django", "FastAPI", "Flask", "PostgreSQL", "Redis", "Docker"]
+        self.ai_tools = ["Claude", "Antigravity", "Gemini", "Codex"]
         self.focus_areas = [
-            "Scalable RESTful APIs & Backend Architecture",
+            "Software Engineering, System Design & Clean Architecture",
+            "Scalable RESTful APIs & Back-End Development",
             "Telegram Bot Systems & Automation (Telethon)",
-            "Clean Code, SOLID Principles & Design Patterns",
-            "Performance Optimization, Debugging & Documentation",
+            "AI-Assisted Engineering, Performance & Maintainability",
         ]
 
     def say_hi(self) -> str:
@@ -74,6 +75,7 @@ class Developer:
 | **Backend & Automation** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,selenium,regex&theme=dark" alt="Backend" /> |
 | **Databases & Caching** | <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,sqlite&theme=dark" alt="Databases" /> |
 | **DevOps & Workflow** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode,pycharm&theme=dark" alt="DevOps and Tools" /> |
+| **AI & Agentic Tools** | <img src="./assets/ai/claude.svg" alt="Claude" /> <img src="./assets/ai/antigravity.svg" alt="Antigravity" /> <img src="./assets/ai/gemini.svg" alt="Gemini" /> <img src="./assets/ai/codex.svg" alt="Codex" /> |
 | **Operating Systems** | <img src="https://skillicons.dev/icons?i=linux,ubuntu,mint,kali,windows&theme=dark" alt="Operating Systems" /> |
 
 </div>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="44" viewBox="0 0 118 44" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="118" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e2433"/>
+      <stop offset="100%" stop-color="#242938"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="118" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <style>
+      .icon-bob {
+        transform-origin: 22px 22px;
+        animation: bob 3s ease-in-out infinite;
+        animation-delay: 1.0s;
+      }
+      .ring-pulse {
+        animation: pulse 3s ease-in-out infinite;
+        animation-delay: 1.0s;
+      }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px) scale(1); }
+        50% { transform: translateY(-1.8px) scale(1.06); }
+      }
+      @keyframes pulse {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1.2" y="1.2" width="115.6" height="41.6" rx="11" fill="url(#bg)"/>
+  <rect class="ring-pulse" x="1.2" y="1.2" width="115.6" height="41.6" rx="11" stroke="url(#accent)" stroke-width="1.4"/>
+
+  <g class="icon-bob">
+    <rect x="8" y="8" width="28" height="28" rx="8" fill="url(#accent)"/>
+    <g transform="translate(11, 11) scale(0.916)">
+      <path fill="#ffffff" d="M12 2.2C12.7 7.4 16.6 11.3 21.8 12C16.6 12.7 12.7 16.6 12 21.8C11.3 16.6 7.4 12.7 2.2 12C7.4 11.3 11.3 7.4 12 2.2Z"/>
+    </g>
+  </g>
+
+  <text x="45" y="26.5" fill="#f8fafc" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">Gemini</text>
+</svg>
