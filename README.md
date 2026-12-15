@@ -71,12 +71,12 @@ class SoftwareEngineer:
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css&theme=dark" alt="Languages" /> |
-| **Backend & Automation** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,selenium,regex&theme=dark" alt="Backend" /> |
-| **Databases & Caching** | <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,sqlite&theme=dark" alt="Databases" /> |
-| **DevOps & Workflow** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode,pycharm&theme=dark" alt="DevOps and Tools" /> |
+| **Languages** | <img src="./assets/skills/languages.svg" alt="Languages" /> |
+| **Backend & Automation** | <img src="./assets/skills/backend.svg" alt="Backend" /> |
+| **Databases & Caching** | <img src="./assets/skills/databases.svg" alt="Databases" /> |
+| **DevOps & Workflow** | <img src="./assets/skills/devops.svg" alt="DevOps and Tools" /> |
 | **AI & Agentic Tools** | <img src="./assets/ai/claude.svg" alt="Claude" /> <img src="./assets/ai/antigravity.svg" alt="Antigravity" /> <img src="./assets/ai/gemini.svg" alt="Gemini" /> <img src="./assets/ai/codex.svg" alt="Codex" /> |
-| **Operating Systems** | <img src="https://skillicons.dev/icons?i=linux,ubuntu,mint,kali,windows&theme=dark" alt="Operating Systems" /> |
+| **Operating Systems** | <img src="./assets/skills/os.svg" alt="Operating Systems" /> |
 
 </div>
 
