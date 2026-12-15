@@ -30,7 +30,11 @@
 
 ## <img src="./assets/stickers/technologist.png" width="34" align="absmiddle" alt="Developer" /> About Me
 
-<img align="right" width="210" src="./assets/stickers/rocket.png" alt="Rocket Animation" />
+<div align="center">
+  <img width="300" src="./assets/stickers/laptop.png" alt="Silver Coding Laptop" />
+</div>
+
+<br/>
 
 I'm **MohammadMahdi Arbabpouri**, a passionate **Software Engineer & Back-End Developer** from Iran 🇮🇷 and a **Computer Engineering graduate (B.Sc.) from Bu-Ali Sina University** <img src="./assets/stickers/grad.png" width="22" align="absmiddle" alt="Graduation Cap" />.
 
