@@ -18,7 +18,6 @@
 
 <!-- Profile Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arbabpouri&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Arbabpouri?label=Followers&style=for-the-badge&color=1e3a8a&logo=github" alt="GitHub Followers" />
   <img src="https://img.shields.io/badge/B.Sc.-Computer%20Engineering-06b6d4?style=for-the-badge&logo=academia&logoColor=white" alt="Computer Engineering" />
   <img src="https://img.shields.io/badge/Iran-%F0%9F%87%AE%F0%9F%87%B7-0f172a?style=for-the-badge" alt="Iran" />
