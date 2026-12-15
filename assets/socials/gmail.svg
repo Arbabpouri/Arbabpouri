@@ -1,63 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="54" viewBox="0 0 176 54" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="58" height="62" viewBox="0 -6 58 68" fill="none">
+  <title>Gmail</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="176" y2="54" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="176" y2="54" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accent" x1="4" y1="4" x2="54" y2="54" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#EA4335"/>
       <stop offset="100%" stop-color="#FB923C"/>
     </linearGradient>
-    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="1.5" y="1.5" width="173" height="51" rx="12"/>
-    </clipPath>
     <style>
-      .icon-wrap {
-        transform-origin: 28px 27px;
-        animation: float 3.2s ease-in-out infinite;
-        animation-delay: 0.8s;
+      .tile {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: waveFloat 3.0s ease-in-out infinite;
+        animation-delay: 0.60s;
       }
-      .border-glow {
-        animation: pulseBorder 3.2s ease-in-out infinite;
-        animation-delay: 0.8s;
-      }
-      .shine {
-        animation: sweep 4.5s ease-in-out infinite;
-        animation-delay: 0.8s;
-      }
-      @keyframes float {
-        0%, 100% { transform: translateY(0px) scale(1); }
-        50% { transform: translateY(-2.2px) scale(1.06); }
-      }
-      @keyframes pulseBorder {
-        0%, 100% { stroke-opacity: 0.45; }
-        50% { stroke-opacity: 1; }
-      }
-      @keyframes sweep {
-        0% { transform: translateX(-180px) skewX(-20deg); }
-        45%, 100% { transform: translateX(260px) skewX(-20deg); }
+      @keyframes waveFloat {
+        0%, 100% {
+          transform: translateY(0px) scale(1);
+          filter: drop-shadow(0px 3px 3px rgba(0, 0, 0, 0.25));
+        }
+        50% {
+          transform: translateY(-4.5px) scale(1.05);
+          filter: drop-shadow(0px 7px 6px rgba(234, 67, 53, 0.45));
+        }
       }
     </style>
   </defs>
-
-  <rect x="1.5" y="1.5" width="173" height="51" rx="12" fill="url(#bg)"/>
-  <g clip-path="url(#cardClip)">
-    <rect class="shine" x="0" y="0" width="60" height="54" fill="url(#shimmer)"/>
-  </g>
-  <rect class="border-glow" x="1.5" y="1.5" width="173" height="51" rx="12" stroke="url(#accent)" stroke-width="1.6"/>
-
-  <g class="icon-wrap">
-    <rect x="11" y="10" width="34" height="34" rx="9" fill="url(#accent)"/>
-    <g transform="translate(18, 17) scale(0.8333)">
+  <g class="tile">
+    <rect x="4" y="4" width="50" height="50" rx="14" fill="url(#accent)"/>
+    <g transform="translate(15.5, 15.5) scale(1.125)">
       <path fill="#ffffff" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
     </g>
   </g>
-
-  <text x="56" y="25" fill="#f8fafc" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">Gmail</text>
-  <text x="56" y="40" fill="#94a3b8" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="500">Send Email</text>
 </svg>

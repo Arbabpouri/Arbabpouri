@@ -116,28 +116,28 @@ class SoftwareEngineer:
 <p>Feel free to reach out for backend collaborations, open-source projects, or tech discussions!</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammad-mahdi-arbabpouri-552b43312/" target="_blank">
+  <a href="https://www.linkedin.com/in/mohammad-mahdi-arbabpouri-552b43312/" target="_blank" title="LinkedIn">
     <img src="./assets/socials/linkedin.svg" alt="LinkedIn" />
   </a>
-  <a href="https://t.me/Jarrare" target="_blank">
-    <img src="./assets/socials/telegram.svg" alt="Telegram" />
+  <a href="https://t.me/Arbabpouri" target="_blank" title="Telegram (@Arbabpouri)">
+    <img src="./assets/socials/telegram.svg" alt="Telegram (@Arbabpouri)" />
   </a>
-  <a href="mailto:mohammadmahdiarbabpouri@gmail.com" target="_blank">
+  <a href="https://t.me/ModernYar" target="_blank" title="Telegram Channel (@ModernYar)">
+    <img src="./assets/socials/telegram-channel.svg" alt="Telegram Channel (@ModernYar)" />
+  </a>
+  <a href="mailto:mohammadmahdiarbabpouri@gmail.com" target="_blank" title="Gmail">
     <img src="./assets/socials/gmail.svg" alt="Gmail" />
   </a>
-  <a href="https://github.com/Arbabpouri" target="_blank">
+  <a href="https://github.com/Arbabpouri" target="_blank" title="GitHub">
     <img src="./assets/socials/github.svg" alt="GitHub" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://stackoverflow.com/users/19901285/mohammadmahdi-arbabpouri" target="_blank">
+  <a href="https://stackoverflow.com/users/19901285/mohammadmahdi-arbabpouri" target="_blank" title="Stack Overflow">
     <img src="./assets/socials/stackoverflow.svg" alt="Stack Overflow" />
   </a>
-  <a href="https://instagram.com/Mohammad_Arbabpouri" target="_blank">
+  <a href="https://instagram.com/Mohammad_Arbabpouri" target="_blank" title="Instagram">
     <img src="./assets/socials/instagram.svg" alt="Instagram" />
   </a>
-  <a href="https://discord.com/invite/SardarCyberym#1740" target="_blank">
+  <a href="https://discord.com/invite/SardarCyberym#1740" target="_blank" title="Discord">
     <img src="./assets/socials/discord.svg" alt="Discord" />
   </a>
 </p>
